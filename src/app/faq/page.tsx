@@ -45,13 +45,13 @@ const faqs: FAQItem[] = [
     category: "warranty",
     question: "What is your 7-Day Transit Damage & Plant Health Guarantee?",
     answer:
-      "If your plant or handcrafted planter arrives with transit damage, broken main stems, or severe dehydration, take a quick photo of the box and plant within 7 days of delivery and send it to our WhatsApp helpline (+91 79917 99135) or care@littleplants.in. We will dispatch an immediate free replacement.",
+      "If your plant or handcrafted planter arrives with transit damage, broken main stems, or severe dehydration, take a quick photo of the box and plant within 7 days of delivery and send it to our WhatsApp helpline (+91 98454 74725) or care@littleplants.in. We will dispatch an immediate free replacement.",
   },
   {
     category: "orders",
     question: "Do you have a physical store where I can browse plants in person?",
     answer:
-      "Yes! We have two relaxed plant stores in Mangaluru: 1) Mannagudda Flagship: Door No : 5, Vijaya Complex, 12-1214/4, Mannagudda Rd (near Atomm Fitness Club), Kudroli, Kodailbail, Mangaluru 575003 (Call: 9845474725, Open: 9:30 AM – 8:30 PM). 2) Mall Branch: UG Entrance, Fiza By Nexus Mall, Mangaladevi Temple Rd, Pandeshwar, Mangaluru 575001 (Call: 7676236369, Open: 10:00 AM – 9:30 PM). WhatsApp for both: +91 79917 99135.",
+      "Yes! We have two relaxed plant stores in Mangaluru: 1) Mannagudda Flagship: Door No : 5, Vijaya Complex, 12-1214/4, Mannagudda Rd (near Atomm Fitness Club), Kudroli, Kodailbail, Mangaluru 575003 (Call: 9845474725, Open: 9:30 AM – 8:30 PM). 2) Mall Branch: UG Entrance, Fiza By Nexus Mall, Mangaladevi Temple Rd, Pandeshwar, Mangaluru 575001 (Call: 7676236369, Open: 10:00 AM – 9:30 PM). WhatsApp for both: +91 98454 74725.",
   },
   {
     category: "warranty",
