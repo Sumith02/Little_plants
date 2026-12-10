@@ -238,7 +238,7 @@ export const Footer: React.FC = () => {
                 <span className="block text-[11px] text-terracotta">Near Atomm Fitness Club, Kudroli, Kodailbail, 575003</span>
                 <div className="flex items-center gap-1.5 pt-0.5 text-[11px] text-charcoal">
                   <Phone className="w-3 h-3 text-olive" />
-                  <a href="tel:09845474725" className="hover:text-olive">098454 74725</a>
+                  <a href="tel:9845474725" className="hover:text-olive">9845474725</a>
                   <span className="text-charcoal-muted">• 9:30 AM – 8:30 PM</span>
                 </div>
               </div>

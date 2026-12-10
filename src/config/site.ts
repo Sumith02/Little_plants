@@ -103,7 +103,7 @@ export const siteConfig: SiteConfig = {
   },
   contact: {
     email: "care@littleplants.in",
-    phone: "098454 74725",
+    phone: "9845474725",
     whatsapp: "+91 79917 99135",
     whatsappNumber: "917991799135",
     hours: "Monday – Sunday, 9:30 AM – 8:30 PM IST",
@@ -113,7 +113,7 @@ export const siteConfig: SiteConfig = {
         city: "Mangaluru - Mannagudda",
         address: "Door No : 5, Vijaya Complex, 12-1214/4, Mannagudda Rd, Kudroli, Kodailbail, Mangaluru, Karnataka 575003",
         landmark: "Near Atomm Fitness Club",
-        phone: "098454 74725",
+        phone: "9845474725",
         timing: "9:30 AM – 8:30 PM (All days)",
       },
       {

@@ -875,7 +875,7 @@ export default function HomePage() {
                 </div>
                 <div className="text-charcoal-muted pt-1 space-y-0.5 text-[11px]">
                   <div>🕒 Open daily: 9:30 AM – 8:30 PM</div>
-                  <div className="text-olive font-semibold">📞 Call: <a href="tel:09845474725" className="hover:underline">098454 74725</a></div>
+                  <div className="text-olive font-semibold">📞 Call: <a href="tel:9845474725" className="hover:underline">9845474725</a></div>
                 </div>
               </div>
 
